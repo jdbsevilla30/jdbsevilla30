@@ -11,6 +11,8 @@ While I look for my next role, I build passion projects and AI-assisted develope
 inside [Herdr](https://herdr.dev). One click on a ticket starts an agent in its own git worktree, already briefed. A
 "Needs you" panel alerts you when an agent is waiting on you, and usage-limit bars track Claude, Codex and DeepSeek.
 
+**[Crewtool](https://github.com/jdbsevilla30/crewtool)**: a plugin for Codex and Claude Code that takes Linear tickets from triage through planning, human approval, implementation, verification, and pull request delivery.
+
 ### 🛠️ Tech stack
 
 - **Languages & frameworks:** C# · .NET · JavaScript · Node.js · React · Remix
