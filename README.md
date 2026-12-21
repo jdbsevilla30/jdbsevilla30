@@ -1,7 +1,7 @@
 ## Hi, I'm JD 👋
 
 Software engineer focused on **backend development**, with full-stack experience across the stack.
-I'm open to **Software Engineer, Backend and Full Stack** roles.
+I'm open to **Software Engineer**, **Frontend Developer**, **Backend Developer**, **Forward Deployed Engineer**, and **Fullstack Developer** roles.
 
 While I look for my next role, I build passion projects and AI-assisted developer workflows.
 
