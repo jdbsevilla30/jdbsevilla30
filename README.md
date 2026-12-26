@@ -17,9 +17,7 @@ I'm open to software engineering, backend, frontend, full-stack, and forward dep
 
 - **[Crewtool](https://github.com/jdbsevilla30/crewtool)** is a Codex and Claude Code plugin that takes Linear tickets from planning to GitHub pull requests. It requires human approval of a specific plan version, ties verification results to the Git commit tested, and closes the Linear ticket after confirming the merge.
 - **[CrewDesk](https://github.com/jdbsevilla30/crewdesk)** brings Linear tickets, coding agents, and usage tracking into the Herdr terminal workspace. It launches briefed agents in isolated Git worktrees and flags sessions waiting for input.
-- **[Portfolio](https://jdbsportfolio.netlify.app/)** is a responsive HTML, CSS, and JavaScript site with project galleries and a Netlify contact form.
-- **E-commerce API** uses ASP.NET Core and PostgreSQL to manage products, orders, inventory, and sales reporting, with EF Core migrations and HTTP integration tests against PostgreSQL.
-- **BugTrace** is a Chrome extension in development that records browser events and interactions locally and exports a diagnostic timeline as standalone HTML or JSON.
+- **[BugTrace](https://github.com/jdbsevilla30/bugtrace)** is a Chrome extension in development that records browser events and interactions locally and exports a diagnostic timeline as standalone HTML or JSON.
 
 ### Tech stack
 
