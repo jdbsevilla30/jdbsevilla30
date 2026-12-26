@@ -1,17 +1,10 @@
 ## Hi, I'm JD 👋
 
-I'm **John Dave Sevilla**, a full-stack software engineer based in Bulacan, Philippines, with a focus on backend systems and AI engineering. I build .NET services, REST APIs, and third-party integrations, and I work directly with clients from discovery through production support. I also build tools that help developers coordinate AI coding agents and verify their changes.
+I'm **John Dave Sevilla**, a full-stack software engineer based in Bulacan, Philippines, with a focus on backend systems and AI engineering. I build .NET services, REST APIs, and third-party integrations, and I work directly with clients from discovery through production support. I also build tools that help ease-up an AI workflow and testing.
 
 [Portfolio](https://jdbsportfolio.netlify.app/) · [johndave.sevilla30@gmail.com](mailto:johndave.sevilla30@gmail.com) · [LinkedIn](https://www.linkedin.com/in/jds30)
 
 I'm open to software engineering, backend, frontend, full-stack, and forward deployed engineering roles. I'm available for onsite, hybrid, and remote work in the Philippines, including full-time, part-time, and contract opportunities.
-
-### Professional experience
-
-- **Two Miss Pink Place Inc.** · Aug 2024–present. I progressed from Software Engineer II to Software Engineer IV and work as a Forward Deployed Engineer. I build and support an e-commerce platform serving South Korea and the Philippines, troubleshoot production issues, and mentor engineers.
-- **Microsource Inc.** · Junior Software Engineer · Jul 2023–May 2024. I led client application migrations and automated background processing for a U.S. auto insurer, cutting manual processing time by 50%.
-- **Cloud Logic Limited** · Customer Service Representative · Feb 2022–Jul 2023. I supported an e-commerce platform and built utilities to automate spreadsheet cleanup.
-- **Sun Kist Enterprise** · Software Developer · 2018–2019. I built Windows Forms and ASP.NET applications and integrated a NodeMCU-powered Wi-Fi vending machine with MikroTik networking.
 
 ### Featured projects
 
@@ -24,8 +17,8 @@ I'm open to software engineering, backend, frontend, full-stack, and forward dep
 - **Backend and APIs** · C#, .NET, ASP.NET Core, Entity Framework Core, Python, Node.js, Express
 - **Frontend** · React, Remix, JavaScript, HTML, CSS, Tailwind CSS
 - **Data, caching, and messaging** · PostgreSQL, SQL Server, MySQL, MongoDB, Redis, Valkey, Kafka, Pusher
-- **Testing and delivery** · Postman, Playwright, Apache JMeter, Git worktrees, CI checks, Docker, Azure
-- **AI developer tooling** · Codex and Claude Code plugins, Herdr integrations, agent coordination, human approval, and commit-specific verification
+- **Testing and delivery** · Postman, Playwright, Apache JMeter, Git worktrees, CI/CD, Docker
+- **AI developer tooling** · Codex, Claude Code, Herdr,
 
 ### Education
 
