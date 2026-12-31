@@ -11,6 +11,7 @@ I'm open to software engineering, backend, frontend, full-stack, and forward dep
 - **[Crewtool](https://github.com/jdbsevilla30/crewtool)** is a Codex and Claude Code plugin that takes Linear tickets from planning to GitHub pull requests. It requires human approval of a specific plan version, ties verification results to the Git commit tested, and closes the Linear ticket after confirming the merge.
 - **[CrewDesk](https://github.com/jdbsevilla30/crewdesk)** brings Linear tickets, coding agents, and usage tracking into the Herdr terminal workspace. It launches briefed agents in isolated Git worktrees and flags sessions waiting for input.
 - **[BugTrace](https://github.com/jdbsevilla30/bugtrace)** is a Chrome extension in development that records browser events and interactions locally and exports a diagnostic timeline as standalone HTML or JSON.
+- **[Color Scheme Generator](https://github.com/jdbsevilla30/Color-Scheme-Generator-Standalone)** turns a single color or an image into a palette. Its [live editor](https://color-scheme-generator-live.color-scheme-generator.workers.dev/) previews the palette on website templates, checks contrast in light and dark modes, and exports CSS and React components.
 
 ### Tech stack
 
